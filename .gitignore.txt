@@ -1,0 +1,42 @@
+# ========== UNITY ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# MemoryCaptures (Unity profiling)
+MemoryCaptures/
+
+# Asset meta data should be included
+!/[Aa]ssets/**/*.meta
+
+# ========== IDE ==========
+.vs/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.user
+*.userprefs
+
+# Visual Studio cache
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== Others ==========
+*.log
+*.tmp
+*.bak
+*.swp
